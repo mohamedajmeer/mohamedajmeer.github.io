@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohamed Nizam Mohamed Ajmeer - Software Engineer portfolio showcasing web development, software engineering projects, and technical skills.">
+    <meta name="keywords" content="Software Engineer, Web Developer, Portfolio, Mohamed Nizam Mohamed Ajmeer, Full Stack Developer">
+    <meta name="author" content="Mohamed Nizam Mohamed Ajmeer">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohamed Nizam Mohamed Ajmeer | Software Engineer">
+    <meta property="og:description" content="Building digital experiences through software development, creative problem-solving and modern technologies.">
+    <meta property="og:image" content="assets/images/profile/og-image.svg">
+    <meta property="og:url" content="https://mohamedajmeer.github.io">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohamed Nizam Mohamed Ajmeer | Software Engineer">
+    <meta name="twitter:description" content="Building digital experiences through software development, creative problem-solving and modern technologies.">
+
+    <title>Mohamed Nizam Mohamed Ajmeer | Software Engineer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <!-- Theme Transition Overlay -->
+    <div class="theme-transition" id="themeTransition"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                    <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="grid-pattern"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting" aria-hidden="true">Hello, I'm</p>
+                <h1 id="hero-title" class="hero-name">MOHAMED NIZAM MOHAMED AJMEER</h1>
+                <p class="hero-title">Software Engineer</p>
+                <p class="hero-description">Building digital experiences through software development, creative problem-solving and modern technologies.</p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+
+                <div class="hero-social">
+                    <a href="https://www.linkedin.com/in/mnmajmeer/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:mnmajmeer.it@gmail.com" class="social-link" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="profile-frame">
+                    <div class="profile-image" id="profileImage">
+                        <img src="assets/images/profile/1.jpg" alt="Mohamed Nizam Mohamed Ajmeer - Software Engineer" class="profile-photo">
+                    </div>
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring profile-ring-2"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Introduction</span>
+                <h2 id="about-title" class="section-title">About Me</h2>
+            </header>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a <strong>Software Engineer</strong> with a strong foundation in software development principles, web application development, and database management. My academic background in Software Engineering has equipped me with comprehensive knowledge of the full software development lifecycle—from requirements analysis and system design to implementation, testing, and maintenance.</p>
+
+                    <p>I specialize in building practical, scalable solutions using modern technologies across the stack. Whether it's developing responsive web applications with clean, maintainable code, designing efficient database structures, or implementing RESTful APIs, I approach each challenge with a problem-solving mindset and attention to detail.</p>
+
+                    <p>My technical journey spans multiple programming languages and frameworks including <strong>C#, .NET, PHP, JavaScript, Java, and Dart</strong>, along with database systems like <strong>MySQL and SQL Server</strong>. I'm experienced with <strong>Flutter</strong> for cross-platform development and <strong>ASP.NET MVC</strong> for robust web applications.</p>
+
+                    <p>Beyond writing code, I value <strong>clean architecture</strong>, <strong>software design patterns</strong>, and <strong>continuous learning</strong>. I stay current with industry trends while focusing on delivering reliable, well-tested software that solves real-world problems.</p>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 18 2 12 8 6"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Problem Solving</h3>
+                        <p>Analytical approach to breaking down complex challenges into manageable solutions</p>
+                    </div>
+
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Clean Code</h3>
+                        <p>Writing maintainable, well-structured code following best practices and design patterns</p>
+                    </div>
+
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Collaboration</h3>
+                        <p>Effective team communication and collaborative development using Git workflows</p>
+                    </div>
+
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6m11-7h-6m-6 0H1"></path>
+                            </svg>
+                        </div>
+                        <h3>Continuous Learning</h3>
+                        <p>Staying current with evolving technologies and expanding my technical skillset</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills" aria-labelledby="skills-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Technical Expertise</span>
+                <h2 id="skills-title" class="section-title">Technical Skills</h2>
+            </header>
+
+            <div class="skills-grid">
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 18 2 12 8 6"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Programming Languages</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">PHP</span></li>
+                        <li class="skill-item"><span class="skill-name">JavaScript</span></li>
+                        <li class="skill-item"><span class="skill-name">C#</span></li>
+                        <li class="skill-item"><span class="skill-name">Dart</span></li>
+                        <li class="skill-item"><span class="skill-name">Python (Basic)</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                            </svg>
+                        </div>
+                        <h3>Frontend Technologies</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">HTML</span></li>
+                        <li class="skill-item"><span class="skill-name">CSS</span></li>
+                        <li class="skill-item"><span class="skill-name">Bootstrap</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                            </svg>
+                        </div>
+                        <h3>Backend Technologies</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">PHP</span></li>
+                        <li class="skill-item"><span class="skill-name">ASP.NET MVC</span></li>
+                        <li class="skill-item"><span class="skill-name">.NET</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                            </svg>
+                        </div>
+                        <h3>Mobile Development</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">Flutter</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </div>
+                        <h3>Databases</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">SQL</span></li>
+                        <li class="skill-item"><span class="skill-name">MySQL</span></li>
+                        <li class="skill-item"><span class="skill-name">SQL Server</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect>
+                                <rect x="14" y="14" width="7" height="7"></rect>
+                            </svg>
+                        </div>
+                        <h3>Development Concepts</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">Object-Oriented Programming (OOP)</span></li>
+                        <li class="skill-item"><span class="skill-name">SDLC</span></li>
+                        <li class="skill-item"><span class="skill-name">UML</span></li>
+                        <li class="skill-item"><span class="skill-name">Database Design</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="4 17 10 11 4 5"></polyline>
+                                <polyline points="20 17 14 11 20 5"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Development Tools</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">Visual Studio Code</span></li>
+                        <li class="skill-item"><span class="skill-name">Android Studio</span></li>
+                        <li class="skill-item"><span class="skill-name">Git</span></li>
+                        <li class="skill-item"><span class="skill-name">GitHub</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 16v-8"></path>
+                                <path d="M8 12h8"></path>
+                            </svg>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">Figma</span></li>
+                        <li class="skill-item"><span class="skill-name">Adobe Photoshop</span></li>
+                        <li class="skill-item"><span class="skill-name">Canva</span></li>
+                    </ul>
+                </article>
+
+                <article class="skill-category">
+                    <header class="category-header">
+                        <div class="category-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                            </svg>
+                        </div>
+                        <h3>Microsoft Office</h3>
+                    </header>
+                    <ul class="skill-list">
+                        <li class="skill-item"><span class="skill-name">Microsoft Word</span></li>
+                        <li class="skill-item"><span class="skill-name">Microsoft Excel</span></li>
+                        <li class="skill-item"><span class="skill-name">Microsoft PowerPoint</span></li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Featured Work</span>
+                <h2 id="projects-title" class="section-title">Projects</h2>
+            </header>
+
+            <div class="projects-grid">
+                <!-- Project 1: BookHaven -->
+                <article class="project-card" data-project="bookhaven">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                            <span>BookHaven</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">BookHaven – Bookstore Management System</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a bookstore management application using C# and Windows Forms.</p>
+                            <p>Used MySQL for database management and data storage.</p>
+                            <p>Applied object-oriented programming and database design concepts.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">C#</span>
+                            <span class="tech-badge">Windows Forms</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Bus Reservation System -->
+                <article class="project-card" data-project="bus-reservation">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                            <span>Bus Reservation</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">Bus Reservation System</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a web-based bus reservation system using HTML, CSS, Java and Bootstrap.</p>
+                            <p>Used MySQL for database management.</p>
+                            <p>Worked with XAMPP during development.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Bootstrap</span>
+                            <span class="tech-badge">XAMPP</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: DreamDay -->
+                <article class="project-card" data-project="dreamday">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                            <span>DreamDay</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">DreamDay – Wedding Planner Web Application</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a wedding planner web application using C# and .NET Framework.</p>
+                            <p>Used SQL Server for database management.</p>
+                            <p>Applied software development and database design principles.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">.NET Framework</span>
+                            <span class="tech-badge">C#</span>
+                            <span class="tech-badge">SQL Server</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Photography Marketplace -->
+                <article class="project-card" data-project="photography">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                <circle cx="12" cy="12" r="4"></circle>
+                            </svg>
+                            <span>Photography Platform</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">Photography Marketplace Platform</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a web-based photography marketplace using PHP, HTML, CSS, JavaScript and Bootstrap.</p>
+                            <p>Used MySQL for data storage and management.</p>
+                            <p>Used Adobe Photoshop for design-related work.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Bootstrap</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: Bio Pharma -->
+                <article class="project-card" data-project="biopharma">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Bio Pharma</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">Bio Pharma – Pharmacy Website</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a pharmacy website using PHP, MySQL, HTML, JavaScript and Bootstrap.</p>
+                            <p>Used Figma and Adobe Photoshop for UI design and visual elements.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Bootstrap</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6: GasByGas -->
+                <article class="project-card" data-project="gasbygas">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 2v4"></path>
+                                <path d="M12 18v4"></path>
+                                <path d="M4.93 4.93l2.83 2.83"></path>
+                                <path d="M16.24 16.24l2.83 2.83"></path>
+                                <path d="M2 12h4"></path>
+                                <path d="M18 12h4"></path>
+                                <path d="M4.93 19.07l2.83-2.83"></path>
+                                <path d="M16.24 7.76l2.83-2.83"></path>
+                            </svg>
+                            <span>GasByGas</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <header class="project-header">
+                            <h3 class="project-title">GasByGas – LP Gas Distribution Management System</h3>
+                        </header>
+                        <div class="project-details">
+                            <p>Developed a web-based gas distribution management system using PHP, HTML, CSS, JavaScript and Bootstrap.</p>
+                            <p>Used MySQL for database management.</p>
+                            <p>Applied UML and project planning concepts.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Bootstrap</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education" aria-labelledby="education-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Academic Background</span>
+                <h2 id="education-title" class="section-title">Education</h2>
+            </header>
+
+            <div class="education-timeline">
+                <article class="education-item">
+                    <div class="education-marker" aria-hidden="true"></div>
+                    <div class="education-content">
+                        <header class="education-header">
+                            <div class="education-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>BEng (Hons) in Software Engineering (Top-up)</h3>
+                                <p class="education-institution">London Metropolitan University (LMU), ESoft Metro Campus (ESU), Kandy</p>
+                            </div>
+                        </header>
+                        <div class="education-meta">
+                            <span class="education-date">2025 – 2026</span>
+                        </div>
+                        <p class="education-description">Final year top-up degree focusing on advanced software engineering principles, system architecture, and professional development practices.</p>
+                    </div>
+                </article>
+
+                <article class="education-item">
+                    <div class="education-marker" aria-hidden="true"></div>
+                    <div class="education-content">
+                        <header class="education-header">
+                            <div class="education-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Pearson BTEC Level 5 HND in Information Technology (Software Engineering Pathway)</h3>
+                                <p class="education-institution">ESoft Metro Campus, Kandy</p>
+                            </div>
+                        </header>
+                        <div class="education-meta">
+                            <span class="education-date">2023 – 2024</span>
+                        </div>
+                        <p class="education-description">Higher National Diploma with specialized focus on software engineering, covering programming, database systems, web development, and software project management.</p>
+                    </div>
+                </article>
+
+                <article class="education-item">
+                    <div class="education-marker" aria-hidden="true"></div>
+                    <div class="education-content">
+                        <header class="education-header">
+                            <div class="education-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>G.C.E. Advanced Level</h3>
+                                <p class="education-institution">Azhar Central College, Akurana, Kandy</p>
+                            </div>
+                        </header>
+                        <div class="education-meta">
+                            <span class="education-date">2021</span>
+                        </div>
+                        <p class="education-description">General Certificate of Education Advanced Level qualification.</p>
+                    </div>
+                </article>
+
+                <article class="education-item">
+                    <div class="education-marker" aria-hidden="true"></div>
+                    <div class="education-content">
+                        <header class="education-header">
+                            <div class="education-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>G.C.E. Ordinary Level</h3>
+                                <p class="education-institution">Azhar Central College, Akurana, Kandy</p>
+                            </div>
+                        </header>
+                        <div class="education-meta">
+                            <span class="education-date">2018</span>
+                        </div>
+                        <p class="education-description">General Certificate of Education Ordinary Level qualification.</p>
+                    </div>
+                </article>
+
+                <article class="education-item">
+                    <div class="education-marker" aria-hidden="true"></div>
+                    <div class="education-content">
+                        <header class="education-header">
+                            <div class="education-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Short Course in Listening & Speech English</h3>
+                                <p class="education-institution">The Open University of Sri Lanka</p>
+                            </div>
+                        </header>
+                        <div class="education-meta">
+                            <span class="education-date">Completed</span>
+                        </div>
+                        <p class="education-description">Professional communication course enhancing English listening and speaking skills for academic and professional environments.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 id="contact-title" class="section-title">Contact</h2>
+            </header>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology.</p>
+
+                    <div class="contact-details">
+                        <a href="mailto:mnmajmeer.it@gmail.com" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">E-mail</span>
+                                <span class="contact-value">mnmajmeer.it@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+94767693963" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Contact No</span>
+                                <span class="contact-value">+94 76 769 3963</span>
+                            </div>
+                        </a>
+
+                        <a href="https://maps.google.com/?q=Kandy,+Sri+Lanka" class="contact-item" target="_blank" rel="noopener noreferrer">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Kandy, Sri Lanka</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/mnmajmeer/" class="contact-item" target="_blank" rel="noopener noreferrer">
+                            <div class="contact-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">linkedin.com/in/mnmajmeer</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required aria-required="true">
+                        <span class="form-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required aria-required="true">
+                        <span class="form-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-input" placeholder="Project inquiry, collaboration, etc." required aria-required="true">
+                        <span class="form-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Your message..." rows="5" required aria-required="true"></textarea>
+                        <span class="form-error" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+                    <p class="form-notice">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        This form uses a mailto fallback. For a fully functional form, integrate with a backend service like Formspree, Netlify Forms, or a custom API.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <p class="footer-tagline">Software Engineer</p>
+                    <p class="footer-copyright">&copy; 2025 Mohamed Nizam Mohamed Ajmeer. All rights reserved.</p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#education">Education</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.linkedin.com/in/mnmajmeer/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                            <li><a href="mailto:mnmajmeer.it@gmail.com">Email</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <button class="back-to-top" id="backToTop" aria-label="Scroll to top">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 15l-6-6-6 6"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
