@@ -44,15 +44,6 @@
     // Back to Top
     backToTop: null
   };
-    },
-    gasbygas: {
-      title: 'GasByGas – LP Gas Distribution Management System',
-      tech: ['PHP', 'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'MySQL'],
-      description: 'A web-based system designed to support LP gas distribution management operations. Includes order management, delivery tracking, customer database, inventory control, and billing system built with PHP and MySQL.',
-      github: '#',
-      live: '#'
-    }
-  };
 
   // ==========================================================================
   // Utility Functions
